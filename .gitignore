@@ -1,0 +1,33 @@
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environment folders
+venv/
+env/
+.venv/
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore data and output files
+*.csv
+*.tsv
+*.xlsx
+*.json
+*.zip
+*.log
+
+# Ignore environment and credential files
+*.env
+kaggle.json
+
+# Ignore temporary Colab files
+*.bak
+*.tmp
+*.swp
